@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b754b"/><stop offset="1" stop-color="#063b2a"/></linearGradient><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff18a"/><stop offset=".48" stop-color="#f5b82e"/><stop offset="1" stop-color="#e87918"/></linearGradient></defs>
+<rect width="900" height="900" rx="150" fill="url(#g)"/>
+<circle cx="450" cy="340" r="260" fill="#092b20" stroke="url(#gold)" stroke-width="22"/>
+<path d="M270 300 Q250 190 350 160 L550 160 Q650 190 630 300 L600 430 Q570 520 450 545 Q330 520 300 430Z" fill="#102e23" stroke="url(#gold)" stroke-width="15"/>
+<path d="M300 180 L600 180 L565 105 L335 105Z" fill="#111b18" stroke="url(#gold)" stroke-width="12"/>
+<path d="M450 112 L450 68 L660 68 L660 94 L475 94" fill="none" stroke="url(#gold)" stroke-width="12" stroke-linecap="round"/>
+<path d="M360 300 Q325 260 360 225 Q390 190 425 220 Q450 180 485 220 Q535 190 555 235 Q590 275 545 310 Q525 350 480 340 Q450 380 420 340 Q380 355 360 300Z" fill="url(#gold)" stroke="#fff0a0" stroke-width="8"/>
+<path d="M450 220 V345 M390 260 L430 285 M510 260 L470 285 M405 320 L440 310 M495 320 L460 310" fill="none" stroke="#fff7c7" stroke-width="9" stroke-linecap="round"/>
+<path d="M270 465 Q350 420 450 480 Q550 420 630 465 L620 525 Q530 500 450 550 Q370 500 280 525Z" fill="#fff" stroke="url(#gold)" stroke-width="12"/>
+<path d="M450 480 Q450 520 450 550" stroke="#d9d3c4" stroke-width="8"/>
+<text x="450" y="680" text-anchor="middle" font-family="Arial,sans-serif" font-size="118" font-weight="900" letter-spacing="3"><tspan fill="#fff">IVO</tspan><tspan fill="#f5b82e">QUIZ</tspan></text>
+<path d="M220 730 Q450 790 680 730" fill="none" stroke="url(#gold)" stroke-width="12" stroke-linecap="round"/>
+<text x="450" y="820" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#fff">APPRENDS • JOUE • PROGRESSE</text>
+</svg>
