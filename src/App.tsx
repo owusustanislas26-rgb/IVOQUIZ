@@ -15,7 +15,7 @@ export default function App() {
   const [active, setActive] = useState<MainSection>("Accueil");
   return <div className="app-shell">
     <header className="topbar">
-      <a className="brand" href="/"><span className="brand-mark">IQ</span> IVOQUIZ</a>
+      <a className="brand" href="./"><img className="brand-logo" src="./ivoquiz-logo.svg" alt="Logo IVOQUIZ" /><span>IVOQUIZ</span></a>
       <span className="tagline">Le savoir devient un jeu.</span>
       <button className="profile" aria-label="Profil">👤</button>
     </header>
